@@ -1,0 +1,10 @@
+# Backend .dockerignore
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Frontend .dockerignore
+node_modules/
+build/
+.env
